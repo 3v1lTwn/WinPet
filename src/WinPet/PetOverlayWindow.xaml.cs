@@ -281,7 +281,7 @@ public partial class PetOverlayWindow : Window
         if (_isDraggingPet)
         {
             _isDraggingPet = false;
-            var movedSpeed = Math.Hypot(_engine.Velocity.Dx, _engine.Velocity.Dy);
+            var movedSpeed = double.Hypot(_engine.Velocity.Dx, _engine.Velocity.Dy);
             _engine.EndDrag();
             if (movedSpeed < 18 && _engine.Position.Y <= _engine.FloorY + 4)
             {

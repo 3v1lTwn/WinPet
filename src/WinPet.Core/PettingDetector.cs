@@ -33,7 +33,7 @@ public sealed class PettingDetector
 
         var dx = point.X - _lastPoint.Value.X;
         var dy = point.Y - _lastPoint.Value.Y;
-        var dist = Math.Hypot(dx, dy);
+        var dist = double.Hypot(dx, dy);
         if (dist < MinSegmentDistance)
         {
             return false;

@@ -145,7 +145,7 @@ public sealed class PetBehaviorEngine
                 {
                     var decay = Math.Max(0, 1.0 - dt * 18.0);
                     Velocity = new Vector2D(Velocity.Dx * decay, Velocity.Dy * decay);
-                    if (Math.Hypot(Velocity.Dx, Velocity.Dy) < 5) Velocity = Vector2D.Zero;
+                    if (double.Hypot(Velocity.Dx, Velocity.Dy) < 5) Velocity = Vector2D.Zero;
                 }
                 UpdateMotionTelemetry(dt, prevX, prevVx);
                 return events;
