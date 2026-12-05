@@ -26,6 +26,10 @@
   <img src="https://img.shields.io/badge/License-MIT-blue" alt="MIT License" />
 </p>
 
+<p align="center">
+  <img src="docs/demo.gif" alt="WinPet Windows 10/11 Desktop Demo" width="760" />
+</p>
+
 WinPet is a lightweight, native **C# / .NET 8 WPF** Windows system-tray desktop pet app. Generate a **4×3 (12-pose)** sprite sheet of your real cat, dog, bird, or any pet using any free AI tool (**Gemini**, **ChatGPT**, **Claude**, etc.), drop the image into **WinPet Studio**, and watch your pet automatically slice every pose, remove the white background locally, and come alive across your Windows desktop!
 
 ---
