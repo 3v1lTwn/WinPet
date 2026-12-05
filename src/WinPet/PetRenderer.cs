@@ -324,7 +324,7 @@ public static class PetRenderer
             var ft = new FormattedText(
                 p.Symbol,
                 System.Globalization.CultureInfo.InvariantCulture,
-                FlowDirection.LeftToRight,
+                System.Windows.FlowDirection.LeftToRight,
                 new Typeface("Segoe UI Emoji"),
                 20,
                 new SolidColorBrush(Color.FromArgb((byte)(alpha * 255), 255, 255, 255)),
