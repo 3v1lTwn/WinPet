@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>12</LangVersion>
+    <AssemblyName>WinPet</AssemblyName>
+    <RootNamespace>WinPet</RootNamespace>
+    <Version>1.0.0</Version>
+    <Product>WinPet</Product>
+    <Description>Turn your real pet into an animated, interactive Windows desktop companion — 100% free, offline, zero API keys.</Description>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\WinPet.Core\WinPet.Core.csproj" />
+  </ItemGroup>
+</Project>
